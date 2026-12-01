@@ -307,29 +307,27 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "IC"
-				(at 36.83 25.4 0)
+			(property "Reference" "U?"
+				(at 42.672 6.4202 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
 			(property "Value" "MMC5983MA"
-				(at 36.83 22.86 0)
+				(at 42.672 3.8802 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Footprint" "MMC5983MA"
+			(property "Footprint" "Package_LGA:LGA-16_3x3mm_P0.5mm"
 				(at 36.83 -77.14 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1158,7 +1156,7 @@
 		(uuid "3adb2ae4-e240-4c60-867b-b1fd39c61d16")
 	)
 	(junction
-		(at 133.35 142.24)
+		(at 133.35 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8249c6a5-a240-48b2-af48-3201ab19229a")
@@ -1168,12 +1166,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c5e79b6b-1fb9-41ee-8326-0ee68655401c")
-	)
-	(junction
-		(at 130.81 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c662fb4d-583b-452f-9a83-5c58358d09da")
 	)
 	(no_connect
 		(at 138.43 127)
@@ -1205,7 +1197,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 127) (xy 135.89 142.24)
+			(xy 135.89 127) (xy 135.89 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1215,7 +1207,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 127) (xy 130.81 142.24)
+			(xy 130.81 127) (xy 130.81 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1225,7 +1217,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 139.7) (xy 133.35 142.24)
+			(xy 133.35 134.62) (xy 133.35 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1235,23 +1227,13 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 142.24) (xy 135.89 142.24)
+			(xy 130.81 137.16) (xy 135.89 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1e4ba316-942b-449f-8fc9-fb3ce7e13480")
-	)
-	(wire
-		(pts
-			(xy 92.71 60.96) (xy 115.57 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "214a61bb-f15c-4679-bc51-0090f0390c7f")
 	)
 	(wire
 		(pts
@@ -1275,7 +1257,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 127) (xy 133.35 134.62)
+			(xy 133.35 127) (xy 133.35 129.54)
 		)
 		(stroke
 			(width 0)
@@ -1295,7 +1277,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 74.93) (xy 109.22 74.93)
+			(xy 113.03 74.93) (xy 104.14 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1305,23 +1287,13 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 142.24) (xy 133.35 143.51)
+			(xy 133.35 137.16) (xy 133.35 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6fab6c20-d16e-463e-969c-0c00f997d986")
-	)
-	(wire
-		(pts
-			(xy 124.46 71.12) (xy 130.81 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "741338d7-57f4-4b13-8b85-4c6e8f91efe1")
 	)
 	(wire
 		(pts
@@ -1375,16 +1347,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 71.12) (xy 130.81 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc7f9cc0-d9bc-4374-b586-e3626c6d0a78")
-	)
-	(wire
-		(pts
 			(xy 115.57 55.88) (xy 115.57 60.96)
 		)
 		(stroke
@@ -1425,7 +1387,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 48.26) (xy 135.89 55.88)
+			(xy 135.89 54.61) (xy 135.89 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4324,12 +4286,12 @@
 	)
 	(hierarchical_label "spi_mag_cs"
 		(shape input)
-		(at 124.46 71.12 180)
+		(at 130.81 74.93 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "4743f3eb-093d-4a81-a371-c97e997ae07a")
 	)
@@ -4368,7 +4330,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 135.89 48.26 0)
+		(at 135.89 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4376,10 +4338,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0b5c4997-4df4-4489-ad1a-8e6d7074ec7d")
 		(property "Reference" "#PWR045"
-			(at 135.89 52.07 0)
+			(at 135.89 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4389,8 +4350,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3A"
-			(at 138.43 46.9899 0)
+		(property "Value" "+3V3"
+			(at 133.604 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4401,7 +4362,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 48.26 0)
+			(at 135.89 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4412,7 +4373,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 48.26 0)
+			(at 135.89 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4423,7 +4384,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 135.89 48.26 0)
+			(at 135.89 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4447,7 +4408,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 133.35 137.16 0)
+		(at 133.35 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4458,7 +4419,7 @@
 		(fields_autoplaced yes)
 		(uuid "2e36e93b-d32d-44c2-a84a-ffa1bb57ced4")
 		(property "Reference" "C21"
-			(at 136.652 135.8962 0)
+			(at 136.652 130.8162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4469,7 +4430,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 136.652 138.4362 0)
+			(at 136.652 133.3562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4480,7 +4441,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 133.35 137.16 0)
+			(at 133.35 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4491,7 +4452,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 137.16 0)
+			(at 133.35 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4502,7 +4463,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 133.35 137.16 0)
+			(at 133.35 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4608,8 +4569,8 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 109.22 74.93 90)
-		(mirror x)
+		(at 104.14 74.93 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4617,10 +4578,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5c1fcf41-48ae-4931-8418-40c879de6adb")
 		(property "Reference" "#PWR074"
-			(at 113.03 74.93 0)
+			(at 104.14 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4630,19 +4590,19 @@
 				)
 			)
 		)
-		(property "Value" "+3V3A"
-			(at 105.41 74.9299 90)
+		(property "Value" "+3V3"
+			(at 101.981 71.3739 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN3810-9_TYPE_B"
-			(at 109.22 74.93 0)
+			(at 104.14 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4653,7 +4613,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 74.93 0)
+			(at 104.14 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4664,7 +4624,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 109.22 74.93 0)
+			(at 104.14 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4698,7 +4658,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3f45a57-3a13-4d27-bcaa-dbcd80cd1298")
-		(property "Reference" "IC3"
+		(property "Reference" "U3"
 			(at 158.242 95.1798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4718,7 +4678,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MMC5983MA"
+		(property "Footprint" "Package_LGA:LGA-16_3x3mm_P0.5mm"
 			(at 152.4 178.74 0)
 			(hide yes)
 			(show_name no)
@@ -4888,7 +4848,7 @@
 		(instances
 			(project "flight_computer_26_27"
 				(path "/4fd124df-e0d9-445f-9973-04852ab50770/fe65a856-dca6-4bee-a452-0b3aa6478d3d"
-					(reference "IC3")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -4896,7 +4856,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 92.71 60.96 270)
+		(at 115.57 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4904,10 +4864,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bd8fda4b-cb57-42a2-8e3a-de16fb21a91d")
 		(property "Reference" "#PWR046"
-			(at 86.36 60.96 0)
+			(at 115.57 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4918,18 +4877,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.392 60.9599 90)
+			(at 113.792 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 60.96 0)
+			(at 115.57 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4940,7 +4899,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 60.96 0)
+			(at 115.57 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4951,7 +4910,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 92.71 60.96 0)
+			(at 115.57 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5074,7 +5033,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1k Ohm"
+		(property "Value" "5.1k Ω"
 			(at 116.84 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5084,7 +5043,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 116.84 73.152 90)
 			(hide yes)
 			(show_name no)
@@ -5134,7 +5093,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 133.35 143.51 0)
+		(at 133.35 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5145,7 +5104,7 @@
 		(fields_autoplaced yes)
 		(uuid "db6d6d1d-1bc0-4201-bf63-a89ac9b06c80")
 		(property "Reference" "#PWR044"
-			(at 133.35 149.86 0)
+			(at 133.35 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5156,7 +5115,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 133.35 148.336 0)
+			(at 133.35 143.256 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5166,7 +5125,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 143.51 0)
+			(at 133.35 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5177,7 +5136,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 143.51 0)
+			(at 133.35 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5188,7 +5147,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 133.35 143.51 0)
+			(at 133.35 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -5,12 +5,13 @@
 	(uuid "27f53e2c-9217-461e-b97e-e44fa70b1c29")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Device:C"
+		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
 				(offset 0.254)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -18,7 +19,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "C"
-				(at 0.635 2.54 0)
+				(at 0.254 1.778 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -28,8 +29,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -40,7 +41,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -61,7 +62,7 @@
 					)
 				)
 			)
-			(property "Description" "Unpolarized capacitor"
+			(property "Description" "Unpolarized capacitor, small symbol"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -72,7 +73,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "cap capacitor"
+			(property "ki_keywords" "capacitor cap"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -94,13 +95,13 @@
 					)
 				)
 			)
-			(symbol "C_0_1"
+			(symbol "C_Small_0_1"
 				(polyline
 					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
+						(xy -1.524 0.508) (xy 1.524 0.508)
 					)
 					(stroke
-						(width 0.508)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -109,10 +110,10 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.508)
+						(width 0.3302)
 						(type default)
 					)
 					(fill
@@ -120,10 +121,10 @@
 					)
 				)
 			)
-			(symbol "C_1_1"
+			(symbol "C_Small_1_1"
 				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
+					(at 0 2.54 270)
+					(length 2.032)
 					(name ""
 						(effects
 							(font
@@ -140,8 +141,8 @@
 					)
 				)
 				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
+					(at 0 -2.54 90)
+					(length 2.032)
 					(name ""
 						(effects
 							(font
@@ -300,59 +301,33 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Symbols:MS561101BA03-50"
+		(symbol "Sensor_Pressure:MS5611-01BA"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "IC"
-				(at 29.21 7.62 0)
+			(property "Reference" "U"
+				(at -6.35 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Value" "MS561101BA03-50"
-				(at 29.21 5.08 0)
+			(property "Value" "MS5611-01BA"
+				(at 7.62 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Footprint" "MS561101BA03-50"
-				(at 29.21 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5611-01BA03&DocType=Data%20Sheet&DocLang=English&PartCntxt=MS561101BA03-50&DocFormat=pdf"
-				(at 29.21 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "Dimensions: Dimensions 5 x 3 x 1 MM | Dimensions .19 x .11 x .04 INCH | Electrical Characteristics: Board Level Pressure Sensor Supply Voltage 1.8  3.6 V | Operation/Application: Output/Span 24 bit ADC | Board Level Pressure Sensor Accuracy +/-1.5mbar | Resolution .012 | Other: Sensor Options No Option | Packaging Features: Board Level Pressure Sensor Package Surface Mountable | Product Type Features: Board Level Pressure Sensor Style Absolute | Board Level Pressure Sensor Type Digital Pressure and Altime"
+			(property "Footprint" "Package_LGA:LGA-8_3x5mm_P1.25mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -363,8 +338,8 @@
 					)
 				)
 			)
-			(property "Height" ""
-				(at 29.21 -394.92 0)
+			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5611-01BA03&DocType=Data+Sheet&DocLang=English"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -372,11 +347,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Manufacturer_Name" "TE Connectivity"
-				(at 29.21 -494.92 0)
+			(property "Description" "Barometric pressure sensor, 10cm resolution, 10 to 1200 mbar, I2C and SPI interface up to 20MHz, LGA-8"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -384,11 +358,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Manufacturer_Part_Number" "MS561101BA03-50"
-				(at 29.21 -594.92 0)
+			(property "ki_keywords" "pressure SPI I2C"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -396,11 +369,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Mouser Part Number" "824-MS561101BA03-50"
-				(at 29.21 -694.92 0)
+			(property "ki_fp_filters" "LGA*3x5mm*P1.25mm*"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -408,49 +380,12 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Measurement-Specialties/MS561101BA03-50?qs=%252BgKeJhng5iV%252BnCz6Qd5iDw%3D%3D"
-				(at 29.21 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Part Number" "MS561101BA03-50"
-				(at 29.21 -894.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/ms561101ba03-50/te-connectivity.html?utm_currency=USD&region=nac"
-				(at 29.21 -994.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "MS561101BA03-50_1_1"
+			(symbol "MS5611-01BA_0_1"
 				(rectangle
-					(start 5.08 2.54)
-					(end 27.94 -10.16)
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -459,9 +394,11 @@
 						(type background)
 					)
 				)
+			)
+			(symbol "MS5611-01BA_1_1"
 				(pin power_in line
-					(at 0 0 0)
-					(length 5.08)
+					(at 0 10.16 270)
+					(length 2.54)
 					(name "VDD"
 						(effects
 							(font
@@ -478,8 +415,8 @@
 					)
 				)
 				(pin input line
-					(at 0 -2.54 0)
-					(length 5.08)
+					(at -10.16 5.08 0)
+					(length 2.54)
 					(name "PS"
 						(effects
 							(font
@@ -496,8 +433,8 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -5.08 0)
-					(length 5.08)
+					(at 0 -10.16 90)
+					(length 2.54)
 					(name "GND"
 						(effects
 							(font
@@ -514,9 +451,9 @@
 					)
 				)
 				(pin input line
-					(at 0 -7.62 0)
-					(length 5.08)
-					(name "CSB_1"
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "CSB"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -532,9 +469,10 @@
 					)
 				)
 				(pin input line
-					(at 33.02 -7.62 180)
-					(length 5.08)
-					(name "CSB_2"
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "CSB"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -550,8 +488,8 @@
 					)
 				)
 				(pin output line
-					(at 33.02 -5.08 180)
-					(length 5.08)
+					(at -10.16 2.54 0)
+					(length 2.54)
 					(name "SDO"
 						(effects
 							(font
@@ -568,8 +506,8 @@
 					)
 				)
 				(pin bidirectional line
-					(at 33.02 -2.54 180)
-					(length 5.08)
+					(at -10.16 0 0)
+					(length 2.54)
 					(name "SDI/SDA"
 						(effects
 							(font
@@ -586,8 +524,8 @@
 					)
 				)
 				(pin input line
-					(at 33.02 0 180)
-					(length 5.08)
+					(at -10.16 -2.54 0)
+					(length 2.54)
 					(name "SCLK"
 						(effects
 							(font
@@ -873,6 +811,16 @@
 		)
 		(uuid "298e8a16-0f5e-4dea-adae-b56c5f8851ae")
 	)
+	(text "I2C 0x76\n"
+		(exclude_from_sim no)
+		(at 128.27 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4833f589-1c3b-47da-90c6-10c38cb7c08b")
+	)
 	(text "CSB_1 and CSB_2 are interchangeable,\nused CSB_2 to keep spi stuff same side"
 		(exclude_from_sim no)
 		(at 120.65 115.57 0)
@@ -884,162 +832,142 @@
 		(uuid "632b5cc1-4c96-4560-9bb6-886ca0e0b3a6")
 	)
 	(junction
-		(at 96.52 91.44)
+		(at 121.92 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0b566167-f680-4b97-aa7b-ce27af43c6fc")
+		(uuid "9bfe7630-2709-4ca9-a0f3-9d0a645caf8a")
 	)
 	(junction
-		(at 96.52 106.68)
+		(at 110.49 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0c98dc7f-ad0a-4c85-b375-4fcb9710f555")
+		(uuid "c903dbbf-a1d6-48e4-aea5-562be0f0fa8f")
 	)
 	(junction
-		(at 153.67 99.06)
+		(at 121.92 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "19489aa0-3d66-410d-babf-c765823ebae3")
-	)
-	(junction
-		(at 110.49 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1c473603-5866-4bde-b288-b06725aa6d14")
-	)
-	(no_connect
-		(at 116.84 99.06)
-		(uuid "22f13cb1-f1ba-4484-99cb-217346c8f11e")
+		(uuid "e1951fd9-9e08-4e77-8dcd-2427e9757c51")
 	)
 	(wire
 		(pts
-			(xy 160.02 99.06) (xy 153.67 99.06)
+			(xy 121.92 71.12) (xy 121.92 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1a726449-c6e1-4ba0-aa17-68a26b0d4509")
+		(uuid "13ac25fd-5f88-447b-927d-ea301a1419b8")
 	)
 	(wire
 		(pts
-			(xy 153.67 99.06) (xy 153.67 104.14)
+			(xy 121.92 74.93) (xy 121.92 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2c158054-c488-45e8-b6f1-b70f18eed2be")
+		(uuid "1d5fe5b4-6b60-4f34-8b90-0ea040d986db")
 	)
 	(wire
 		(pts
-			(xy 116.84 93.98) (xy 110.49 93.98)
+			(xy 121.92 72.39) (xy 121.92 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "322b5b7b-91d6-4ec6-89aa-3ae80718d634")
+		(uuid "2af13e2f-c227-45d2-a42c-00c033de8615")
 	)
 	(wire
 		(pts
-			(xy 161.29 104.14) (xy 168.91 104.14)
+			(xy 110.49 92.71) (xy 111.76 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6b41b408-ca04-4d70-b92f-15a664ea04c0")
+		(uuid "33cfd1f5-482c-4ef3-8fbc-07dc7c920d65")
 	)
 	(wire
 		(pts
-			(xy 110.49 96.52) (xy 110.49 106.68)
+			(xy 121.92 74.93) (xy 127 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7828d71c-874d-4400-bfd0-0d4abbb0c897")
+		(uuid "4111c5c4-468b-471f-8156-2b8415037bdf")
 	)
 	(wire
 		(pts
-			(xy 153.67 99.06) (xy 149.86 99.06)
+			(xy 111.76 82.55) (xy 111.76 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "79c9b5ee-bae5-4d11-921c-ced901bc1c9d")
+		(uuid "52e85c41-a1ee-4494-bd7e-13c946bd62b1")
 	)
 	(wire
 		(pts
-			(xy 96.52 91.44) (xy 96.52 93.98)
+			(xy 121.92 97.79) (xy 121.92 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8330f453-3a91-4626-9506-d03313dca9de")
+		(uuid "5b2ff4bd-3cd0-4972-904a-263c1c866a44")
 	)
 	(wire
 		(pts
-			(xy 110.49 93.98) (xy 110.49 96.52)
+			(xy 104.14 92.71) (xy 110.49 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "93adab6c-316c-4aae-a752-80d697e4d777")
+		(uuid "74dd3939-4fcf-4ead-9313-9f5831050e55")
 	)
 	(wire
 		(pts
-			(xy 96.52 106.68) (xy 110.49 106.68)
+			(xy 86.36 96.52) (xy 102.87 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9cdd59a2-ba5d-43ef-9302-1eaa00ff4373")
+		(uuid "8cc3179b-46e3-460e-a395-53629e697abe")
 	)
 	(wire
 		(pts
-			(xy 116.84 91.44) (xy 96.52 91.44)
+			(xy 132.08 74.93) (xy 133.35 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e2443482-7ceb-4e3b-aa5a-77694e3294ff")
+		(uuid "adda7cd0-6ac2-41f7-b142-4f8d2b976c24")
 	)
 	(wire
 		(pts
-			(xy 96.52 82.55) (xy 96.52 91.44)
+			(xy 110.49 96.52) (xy 110.49 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e5fa7eda-1537-4369-918c-f436dfd39c64")
+		(uuid "c30b48f3-6fe9-4a3c-b9ee-140cf0fd4c3e")
 	)
 	(wire
 		(pts
-			(xy 96.52 101.6) (xy 96.52 107.95)
+			(xy 111.76 72.39) (xy 121.92 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f991db63-bd11-4670-9baa-bcc1da40b8b0")
-	)
-	(wire
-		(pts
-			(xy 110.49 96.52) (xy 116.84 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcb347c1-7cee-481a-9654-c6ef326c1af4")
+		(uuid "e5ab2e65-191f-4c14-b684-f5f2a64e0e89")
 	)
 	(image
 		(at 120.904 147.828)
@@ -2755,51 +2683,51 @@
 	)
 	(hierarchical_label "spi_baro_cs"
 		(shape input)
-		(at 160.02 99.06 0)
+		(at 104.14 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "1c1b74f4-5d18-46ef-a1d1-b06f1dc5b18c")
 	)
 	(hierarchical_label "spi_sck"
 		(shape input)
-		(at 149.86 91.44 0)
+		(at 111.76 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "2269ce46-20e0-4da5-a6d8-0b79e4c8dd62")
 	)
 	(hierarchical_label "spi_mosi"
 		(shape input)
-		(at 149.86 93.98 0)
+		(at 111.76 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "3bfafe44-ee5c-4f4d-8684-807628dd8767")
 	)
 	(hierarchical_label "spi_miso"
 		(shape output)
-		(at 149.86 96.52 0)
+		(at 111.76 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "666260c8-ab1d-419a-912a-568787fd2d0e")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 96.52 107.95 0)
+		(at 121.92 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2808,9 +2736,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1190b78d-93d0-4c25-aea4-47c6196ca625")
-		(property "Reference" "#PWR048"
-			(at 96.52 114.3 0)
+		(uuid "28a73c06-6d7e-4541-821a-15f083f2a05e")
+		(property "Reference" "#PWR08"
+			(at 121.92 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2821,7 +2749,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 96.52 113.03 0)
+			(at 121.92 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2831,7 +2759,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 107.95 0)
+			(at 121.92 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2842,7 +2770,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 107.95 0)
+			(at 121.92 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2853,7 +2781,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 107.95 0)
+			(at 121.92 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2864,12 +2792,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "b191ddf5-7451-4dbe-b111-306c5282140e")
+			(uuid "f82df596-4222-46e7-b0e4-523d4b0a67f4")
 		)
 		(instances
 			(project "flight_computer_26_27"
 				(path "/4fd124df-e0d9-445f-9973-04852ab50770/620043f8-9a4a-4c44-9660-9fa99a790876"
-					(reference "#PWR048")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -2877,7 +2805,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 96.52 82.55 0)
+		(at 121.92 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2885,10 +2813,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1d1c9aeb-9512-4123-a340-42c75a3d2ce7")
-		(property "Reference" "#PWR047"
-			(at 96.52 86.36 0)
+		(uuid "9e82a939-1ac4-4961-a712-5939db4affe9")
+		(property "Reference" "#PWR07"
+			(at 121.92 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2898,8 +2825,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3A"
-			(at 99.06 81.2799 0)
+		(property "Value" "+3V3"
+			(at 113.792 69.596 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2909,8 +2836,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN3810-9_TYPE_B"
-			(at 96.52 82.55 0)
+		(property "Footprint" ""
+			(at 121.92 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2921,7 +2848,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 82.55 0)
+			(at 121.92 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2932,7 +2859,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 96.52 82.55 0)
+			(at 121.92 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2943,20 +2870,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "8f3b7a25-9043-431f-a288-b399c1d47fa8")
+			(uuid "36ac0b23-4125-4dab-bdd5-399a7f8d6653")
 		)
 		(instances
 			(project "flight_computer_26_27"
 				(path "/4fd124df-e0d9-445f-9973-04852ab50770/620043f8-9a4a-4c44-9660-9fa99a790876"
-					(reference "#PWR047")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Symbols:MS561101BA03-50")
-		(at 116.84 91.44 0)
+		(lib_id "Device:C_Small")
+		(at 129.54 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2965,9 +2892,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5089199e-daeb-4634-93cb-55b16a102b2a")
-		(property "Reference" "IC2"
-			(at 133.35 84.074 0)
+		(uuid "a9cbd94e-34c4-462a-984e-239664922140")
+		(property "Reference" "C6"
+			(at 129.5463 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2976,8 +2903,8 @@
 				)
 			)
 		)
-		(property "Value" "MS561101BA03-50"
-			(at 133.35 86.614 0)
+		(property "Value" "100 nF"
+			(at 129.5463 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2986,192 +2913,8 @@
 				)
 			)
 		)
-		(property "Footprint" "MS561101BA03-50"
-			(at 146.05 186.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5611-01BA03&DocType=Data%20Sheet&DocLang=English&PartCntxt=MS561101BA03-50&DocFormat=pdf"
-			(at 146.05 286.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Dimensions: Dimensions 5 x 3 x 1 MM | Dimensions .19 x .11 x .04 INCH | Electrical Characteristics: Board Level Pressure Sensor Supply Voltage 1.8  3.6 V | Operation/Application: Output/Span 24 bit ADC | Board Level Pressure Sensor Accuracy +/-1.5mbar | Resolution .012 | Other: Sensor Options No Option | Packaging Features: Board Level Pressure Sensor Package Surface Mountable | Product Type Features: Board Level Pressure Sensor Style Absolute | Board Level Pressure Sensor Type Digital Pressure and Altime"
-			(at 116.84 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 146.05 486.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "TE Connectivity"
-			(at 146.05 586.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "MS561101BA03-50"
-			(at 146.05 686.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "824-MS561101BA03-50"
-			(at 146.05 786.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Measurement-Specialties/MS561101BA03-50?qs=%252BgKeJhng5iV%252BnCz6Qd5iDw%3D%3D"
-			(at 146.05 886.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "MS561101BA03-50"
-			(at 146.05 986.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/ms561101ba03-50/te-connectivity.html?utm_currency=USD&region=nac"
-			(at 146.05 1086.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "d3a4d195-72f4-4c7b-911c-88937fcaa5d0")
-		)
-		(pin "4"
-			(uuid "58d6877b-c25f-4d7f-a638-bda9438f6bba")
-		)
-		(pin "5"
-			(uuid "5f6b2e7f-4964-4edb-9546-4782d1c800cf")
-		)
-		(pin "8"
-			(uuid "38c40c48-f5fd-4644-8bcb-f8af9b98eb38")
-		)
-		(pin "1"
-			(uuid "fbd08441-f4c5-46c0-8be9-09777fdefdbc")
-		)
-		(pin "6"
-			(uuid "9f8c17fe-7014-4395-9d7b-5ae7497bfa75")
-		)
-		(pin "7"
-			(uuid "4d2965aa-5b7c-4f98-971f-d6377754d970")
-		)
-		(pin "3"
-			(uuid "c49a09cd-b0df-411b-a138-afab1c6a0d66")
-		)
-		(instances
-			(project "flight_computer_26_27"
-				(path "/4fd124df-e0d9-445f-9973-04852ab50770/620043f8-9a4a-4c44-9660-9fa99a790876"
-					(reference "IC2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 157.48 104.14 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d0bc5fc2-8473-4d38-9829-feae2c5fc677")
-		(property "Reference" "R3"
-			(at 157.48 109.982 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5.1k Ohm"
-			(at 157.48 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 102.362 90)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 129.54 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3182,7 +2925,98 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 104.14 0)
+			(at 129.54 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 129.54 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2d6a2c75-d92e-4cbc-90ab-f39c9f47fadc")
+		)
+		(pin "1"
+			(uuid "00d3c64e-f00e-46c4-a1d3-85f968ad2969")
+		)
+		(instances
+			(project "flight_computer_26_27"
+				(path "/4fd124df-e0d9-445f-9973-04852ab50770/620043f8-9a4a-4c44-9660-9fa99a790876"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 106.68 96.52 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d0bc5fc2-8473-4d38-9829-feae2c5fc677")
+		(property "Reference" "R3"
+			(at 106.68 102.362 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5.1k Ohm"
+			(at 106.68 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 106.68 94.742 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3193,7 +3027,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 157.48 104.14 0)
+			(at 106.68 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3219,9 +3053,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 96.52 97.79 0)
-		(mirror y)
+		(lib_id "Sensor_Pressure:MS5611-01BA")
+		(at 121.92 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3229,9 +3062,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "edf89a2b-f013-4ec5-b72f-6faa874f9ab4")
-		(property "Reference" "C24"
-			(at 92.71 96.5199 0)
+		(fields_autoplaced yes)
+		(uuid "de7cb782-e7d8-40c3-bd82-f4767424fa08")
+		(property "Reference" "U2"
+			(at 130.81 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3241,8 +3075,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 92.71 99.0599 0)
+		(property "Value" "MS5611-01BA"
+			(at 130.81 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3252,8 +3086,118 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 95.5548 101.6 0)
+		(property "Footprint" "Package_LGA:LGA-8_3x5mm_P1.25mm"
+			(at 121.92 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5611-01BA03&DocType=Data+Sheet&DocLang=English"
+			(at 121.92 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SNAPEDA_PACKAGE_ID" ""
+			(at 121.92 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "65336b74-d44e-46c8-847a-ba0a97abbf78")
+		)
+		(pin "1"
+			(uuid "8aac13bb-7158-4d9a-81c1-7e03660633fa")
+		)
+		(pin "6"
+			(uuid "66170669-c433-43e4-9a52-bc0280cc62f6")
+		)
+		(pin "2"
+			(uuid "eeaed48e-4b33-44ac-85eb-43e437662ea6")
+		)
+		(pin "4"
+			(uuid "39a49b01-9361-4f51-8fc3-fb5d08762c73")
+		)
+		(pin "5"
+			(uuid "7886ca90-6629-477c-bd8a-ea348b66886c")
+		)
+		(pin "8"
+			(uuid "9092af74-abbd-4410-a337-899328624e71")
+		)
+		(pin "7"
+			(uuid "c44e90e2-66de-4554-a28c-12491e7881ab")
+		)
+		(instances
+			(project "flight_computer_26_27"
+				(path "/4fd124df-e0d9-445f-9973-04852ab50770/620043f8-9a4a-4c44-9660-9fa99a790876"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 133.35 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dfecc95c-a0bd-457d-8a9c-b2a3f96bb6bb")
+		(property "Reference" "#PWR089"
+			(at 133.35 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 131.826 79.2479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3264,7 +3208,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 97.79 0)
+			(at 133.35 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3274,8 +3218,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 96.52 97.79 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 133.35 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3284,17 +3228,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "1b85d89b-653d-4a47-aea8-05576cfeeb12")
 		)
 		(pin "1"
-			(uuid "49aa8ff1-8617-4207-a080-de2b8d7c0ccc")
+			(uuid "0393451d-4530-468a-aa49-42c1189bc3ad")
 		)
 		(instances
 			(project "flight_computer_26_27"
 				(path "/4fd124df-e0d9-445f-9973-04852ab50770/620043f8-9a4a-4c44-9660-9fa99a790876"
-					(reference "C24")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -3302,7 +3243,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 168.91 104.14 270)
+		(at 86.36 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3310,10 +3251,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "fb94e69b-690f-4397-a633-7dcb9d877f2b")
 		(property "Reference" "#PWR070"
-			(at 165.1 104.14 0)
+			(at 86.36 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3323,8 +3263,8 @@
 				)
 			)
 		)
-		(property "Value" "+3V3A"
-			(at 172.72 104.1399 90)
+		(property "Value" "+3V3"
+			(at 84.074 92.4559 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3335,7 +3275,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:Diodes_UDFN3810-9_TYPE_B"
-			(at 168.91 104.14 0)
+			(at 86.36 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3346,7 +3286,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 104.14 0)
+			(at 86.36 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3357,7 +3297,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 168.91 104.14 0)
+			(at 86.36 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
