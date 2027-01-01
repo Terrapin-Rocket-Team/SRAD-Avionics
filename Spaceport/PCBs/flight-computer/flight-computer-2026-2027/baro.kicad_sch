@@ -843,15 +843,9 @@
 		(color 0 0 0 0)
 		(uuid "c903dbbf-a1d6-48e4-aea5-562be0f0fa8f")
 	)
-	(junction
-		(at 121.92 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e1951fd9-9e08-4e77-8dcd-2427e9757c51")
-	)
 	(wire
 		(pts
-			(xy 121.92 71.12) (xy 121.92 72.39)
+			(xy 121.92 71.12) (xy 121.92 74.93)
 		)
 		(stroke
 			(width 0)
@@ -868,16 +862,6 @@
 			(type default)
 		)
 		(uuid "1d5fe5b4-6b60-4f34-8b90-0ea040d986db")
-	)
-	(wire
-		(pts
-			(xy 121.92 72.39) (xy 121.92 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2af13e2f-c227-45d2-a42c-00c033de8615")
 	)
 	(wire
 		(pts
@@ -898,16 +882,6 @@
 			(type default)
 		)
 		(uuid "4111c5c4-468b-471f-8156-2b8415037bdf")
-	)
-	(wire
-		(pts
-			(xy 111.76 82.55) (xy 111.76 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52e85c41-a1ee-4494-bd7e-13c946bd62b1")
 	)
 	(wire
 		(pts
@@ -951,6 +925,16 @@
 	)
 	(wire
 		(pts
+			(xy 108.966 82.55) (xy 111.76 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3900029-8641-4de5-8128-1a815b9b27ad")
+	)
+	(wire
+		(pts
 			(xy 110.49 96.52) (xy 110.49 92.71)
 		)
 		(stroke
@@ -958,16 +942,6 @@
 			(type default)
 		)
 		(uuid "c30b48f3-6fe9-4a3c-b9ee-140cf0fd4c3e")
-	)
-	(wire
-		(pts
-			(xy 111.76 72.39) (xy 121.92 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5ab2e65-191f-4c14-b684-f5f2a64e0e89")
 	)
 	(image
 		(at 120.904 147.828)
@@ -2876,6 +2850,85 @@
 			(project "flight_computer_26_27"
 				(path "/4fd124df-e0d9-445f-9973-04852ab50770/620043f8-9a4a-4c44-9660-9fa99a790876"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 108.966 82.55 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3ef9db3-82d4-4e9c-ba80-c72b0bbdf44b")
+		(property "Reference" "#PWR016"
+			(at 102.616 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 105.41 82.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 108.966 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 108.966 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 108.966 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89c4e337-d79a-4a3a-b5fd-eb035745dd50")
+		)
+		(instances
+			(project "flight_computer_26_27"
+				(path "/4fd124df-e0d9-445f-9973-04852ab50770/620043f8-9a4a-4c44-9660-9fa99a790876"
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
